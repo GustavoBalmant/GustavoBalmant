@@ -16,7 +16,7 @@
 | Classe | Estudante de Engenharia de Computação |
 | Academia Pokémon | CEFET-MG |
 | Região | Brasil |
-| Projeto em andamento | PDF-to-OCR |
+| Projeto em andamento | Site UMP-POBH |
  
 ## ⚔️ Meus golpes
  
